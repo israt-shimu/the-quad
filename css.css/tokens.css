@@ -1,0 +1,48 @@
+/* =================================
+   THE QUAD - DESIGN TOKENS
+================================= */
+
+:root {
+
+    /* Colour palette */
+    --paper: #F2E9DC;
+    --ink: #38332D;
+    --terracotta: #A65E46;
+    --olive: #747653;
+    --sand: #D3BFA5;
+
+    /* Extra colours */
+    --muted: #746D63;
+    --soft-paper: #EAE0D1;
+    --border: #C9BBA8;
+
+    /* Typography */
+    --heading-font: "Playfair Display", serif;
+    --body-font: "Source Sans 3", sans-serif;
+
+    --text-small: 0.85rem;
+    --text-normal: 1rem;
+    --text-large: 1.2rem;
+
+    --heading-small: 1.4rem;
+    --heading-medium: 2rem;
+    --heading-large: 3rem;
+
+    /* Spacing */
+    --space-xs: 8px;
+    --space-sm: 16px;
+    --space-md: 24px;
+    --space-lg: 40px;
+    --space-xl: 60px;
+
+    /* Layout */
+    --page-width: 1200px;
+    --reading-width: 68ch;
+
+    /* Borders */
+    --border-thin: 1px solid var(--border);
+    --border-strong: 2px solid var(--ink);
+
+    /* Transitions */
+    --transition: 0.3s ease;
+}

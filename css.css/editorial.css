@@ -1,0 +1,512 @@
+/* =================================
+   THE QUAD - EDITORIAL STYLING
+================================= */
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body-font);
+    font-size: var(--text-normal);
+    line-height: 1.65;
+}
+
+
+/* HEADER */
+
+.edition-bar {
+    background: var(--ink);
+    color: var(--paper);
+    font-size: var(--text-small);
+    letter-spacing: 1px;
+}
+
+.masthead {
+    border-bottom: var(--border-strong);
+}
+
+.masthead h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 1;
+    letter-spacing: 3px;
+    margin: 10px 0;
+}
+
+.masthead p {
+    color: var(--muted);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: var(--text-small);
+}
+
+.main-nav {
+    border-bottom: var(--border-thin);
+}
+
+.main-nav a {
+    color: var(--ink);
+    font-weight: 600;
+    transition: color var(--transition);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--terracotta);
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    font-family: var(--heading-font);
+    font-size: var(--heading-small);
+    border-bottom: var(--border-strong);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.category {
+    display: inline-block;
+    color: var(--terracotta);
+    font-size: var(--text-small);
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+}
+
+
+/* BREAKING NEWS */
+
+.breaking-news {
+    border-top: var(--border-strong);
+    border-bottom: var(--border-strong);
+}
+
+.breaking-label {
+    background: var(--terracotta);
+    color: var(--paper);
+    font-size: var(--text-small);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ticker-track span {
+    font-weight: 600;
+}
+
+
+/* HOMEPAGE STORIES */
+
+.small-story {
+    padding: 14px 0;
+    border-bottom: var(--border-thin);
+}
+
+.small-story h3,
+.side-story h3 {
+    font-family: var(--heading-font);
+    font-size: 1.1rem;
+    line-height: 1.35;
+    margin: 7px 0;
+}
+
+.small-story p,
+.featured-story p,
+.editorial-card p,
+.archive-card p {
+    color: var(--muted);
+}
+
+.featured-story h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.featured-intro {
+    font-size: var(--text-large);
+}
+
+figcaption {
+    color: var(--muted);
+    font-size: 0.78rem;
+    padding-top: 7px;
+}
+
+.read-link {
+    color: var(--terracotta);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.read-link:hover {
+    color: var(--olive);
+    text-decoration: underline;
+}
+
+
+/* EDITORIAL CARDS */
+
+.editorial-card {
+    padding: 20px;
+    border-top: 3px solid var(--olive);
+    background: var(--soft-paper);
+    transition: transform var(--transition);
+}
+
+.editorial-card:hover {
+    transform: translateY(-4px);
+}
+
+.editorial-card h3 {
+    font-family: var(--heading-font);
+    line-height: 1.35;
+}
+
+
+/* PAGE INTRO */
+
+.page-intro h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    margin: 12px 0;
+}
+
+.page-intro p {
+    color: var(--muted);
+    font-size: var(--text-large);
+}
+
+
+/* DESKS FILTER */
+
+.filter-labels label {
+    border: var(--border-thin);
+    color: var(--ink);
+    transition: all var(--transition);
+}
+
+.filter-labels label:hover {
+    background: var(--sand);
+}
+
+#all:checked ~ .filter-labels label[for="all"],
+#campus:checked ~ .filter-labels label[for="campus"],
+#academia:checked ~ .filter-labels label[for="academia"],
+#culture:checked ~ .filter-labels label[for="culture"],
+#opinion:checked ~ .filter-labels label[for="opinion"] {
+    background: var(--olive);
+    color: var(--paper);
+    border-color: var(--olive);
+}
+
+.archive-card {
+    padding-bottom: 18px;
+    border-bottom: var(--border-thin);
+}
+
+.archive-card h3 {
+    font-family: var(--heading-font);
+    line-height: 1.35;
+    font-size: 1.3rem;
+}
+
+
+/* ARTICLE */
+
+.article-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    margin-top: 0;
+}
+
+.article-content h3 {
+    font-family: var(--heading-font);
+    font-size: 1.6rem;
+    margin-top: 35px;
+}
+
+.article-deck {
+    font-size: 1.25rem;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.article-content p {
+    line-height: 1.85;
+}
+
+.article-meta {
+    border-top: 3px solid var(--olive);
+    padding-top: 15px;
+}
+
+.article-meta p {
+    font-size: var(--text-small);
+    color: var(--muted);
+}
+
+.drop-cap::first-letter {
+    float: left;
+    font-family: var(--heading-font);
+    font-size: 4.2rem;
+    line-height: 0.85;
+    padding: 8px 8px 0 0;
+    color: var(--terracotta);
+}
+
+.pull-quote {
+    border-left: 4px solid var(--terracotta);
+    padding: 10px 20px;
+    font-family: var(--heading-font);
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--olive);
+}
+
+
+/* ARTICLE TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    text-align: left;
+}
+
+th,
+td {
+    border: var(--border-thin);
+    padding: 12px 15px;
+}
+
+th {
+    background: var(--olive);
+    color: var(--paper);
+}
+
+tr:nth-child(even) {
+    background: var(--soft-paper);
+}
+
+.article-note {
+    border-top: var(--border-thin);
+    padding-top: 15px;
+    color: var(--muted);
+    font-size: var(--text-small);
+}
+
+
+/* NEWSROOM */
+
+.newsroom-intro p {
+    color: var(--muted);
+}
+
+.team-card {
+    padding: 22px;
+    border: var(--border-thin);
+    background: var(--soft-paper);
+}
+
+.team-card h3 {
+    font-family: var(--heading-font);
+}
+
+.role-badge {
+    display: inline-block;
+    color: var(--olive);
+    border: 1px solid var(--olive);
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.section-description {
+    color: var(--muted);
+}
+
+
+/* FORM */
+
+.reader-form label {
+    font-weight: 600;
+}
+
+.reader-form input,
+.reader-form textarea {
+    border: var(--border-thin);
+    background: var(--soft-paper);
+    color: var(--ink);
+    font: inherit;
+    outline: none;
+}
+
+.reader-form input:focus,
+.reader-form textarea:focus {
+    border-color: var(--terracotta);
+    box-shadow: 0 0 0 2px rgba(166, 94, 67, 0.15);
+}
+
+.reader-form input:invalid:not(:placeholder-shown),
+.reader-form textarea:invalid:not(:placeholder-shown) {
+    border-color: var(--terracotta);
+}
+
+.reader-form input:valid:not(:placeholder-shown) {
+    border-color: var(--olive);
+}
+
+.reader-form button {
+    border: none;
+    background: var(--terracotta);
+    color: var(--paper);
+    font: inherit;
+    font-weight: 700;
+    transition: background var(--transition);
+}
+
+.reader-form button:hover {
+    background: var(--olive);
+}
+
+.form-note {
+    color: var(--muted);
+    font-size: var(--text-small);
+}
+
+
+/* CONFIRMATION MODAL */
+
+.confirmation-modal {
+    background: rgba(56, 51, 45, 0.75);
+}
+
+.confirmation-box {
+    background: var(--paper);
+    border-top: 5px solid var(--olive);
+}
+
+.confirmation-box h2 {
+    font-family: var(--heading-font);
+}
+
+
+/* FOOTER */
+
+.site-footer {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.site-footer h2 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+.site-footer p {
+    color: var(--sand);
+    font-size: var(--text-small);
+}
+
+
+/* ACCESSIBILITY */
+
+a:focus-visible,
+button:focus-visible,
+label:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .masthead .university-name {
+    color: #A65E46 !important;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+
+/* =================================
+   CONVOCATION FEATURE - HOMEPAGE
+================================= */
+
+.convocation-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+
+    align-items: center;
+
+margin: 30px 0;
+padding: 25px 0;
+border-top: var(--border-strong);
+border-bottom: var(--border-thin);
+
+
+}
+
+     .convocation-image {
+        
+        width: 100%;
+        max-width: 660px;
+        margin: 0;}
+
+        .convocation-image{
+display: block;
+width: 100%;
+height: 410px;
+object-fit: cover;
+background-color: var(--soft-paper);
+
+        }
+
+
+    
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .convocation-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        
+    }
+
+    .convocation-image {
+        max-width: 100%;
+        
+    }
+
+    .convocation-image img {
+        height: 250px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+}
